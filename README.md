@@ -7,7 +7,7 @@ Study material made from five of Andrej Karpathy's videos and one of his small p
 ## The five videos
 
 | No. | Video | Length | Presentation |
-|---|---|---|---|---|
+|---|---|---|---|
 | 01 | [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY) | 1 h 56 min | [PDF, 69 pages](01.%20Let's%20build%20GPT%20from%20scratch.pdf) |
 | 02 | [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) | 1 h | [PDF, 43 pages](02.%20Intro%20to%20LLMs.pdf) |
 | 03 | [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE) | 2 h 14 min | [PDF, 74 pages](03.%20Lets%20build%20the%20GPT%20Tokenizer.pdf) |
