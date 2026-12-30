@@ -6,13 +6,14 @@ Study material made from five of Andrej Karpathy's videos and one of his small p
 
 ## The five videos
 
-| No. | Video | Length | Presentation | Text |
+| No. | Video | Length | Presentation |
 |---|---|---|---|---|
-| 01 | [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY) | 1 h 56 min | [PDF, 69 pages](presentation/01.%20Let's%20build%20GPT%20from%20scratch.pdf) | [Read](transcript/01.%20Let's%20build%20GPT%20from%20scratch.txt) |
-| 02 | [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) | 1 h | [PDF, 43 pages](presentation/02.%20Intro%20to%20LLMs.pdf) | [Read](transcript/02.%20Intro%20to%20LLMs.txt) |
-| 03 | [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE) | 2 h 14 min | [PDF, 74 pages](presentation/03.%20Lets%20build%20the%20GPT%20Tokenizer.pdf) | [Read](transcript/03.%20Lets%20build%20the%20GPT%20Tokenizer.txt) |
-| 04 | [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU) | 4 h 1 min | [PDF, 138 pages](presentation/04.%20Lets%20reproduce%20GPT-2%20124M.pdf) | [Read](transcript/04.%20Lets%20reproduce%20GPT-2%20124M.txt) |
-| 05 | [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) | 3 h 31 min | [PDF, 121 pages](presentation/05.%20Deep%20Dive%20into%20Frontier%20LLMs.pdf) | [Read](transcript/05.%20Deep%20Dive%20into%20Frontier%20LLMs.txt) |
+| 01 | [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY) | 1 h 56 min | [PDF, 69 pages](01.%20Let's%20build%20GPT%20from%20scratch.pdf) |
+| 02 | [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) | 1 h | [PDF, 43 pages](02.%20Intro%20to%20LLMs.pdf) |
+| 03 | [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE) | 2 h 14 min | [PDF, 74 pages](03.%20Lets%20build%20the%20GPT%20Tokenizer.pdf) |
+| 04 | [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU) | 4 h 1 min | [PDF, 138 pages](04.%20Lets%20reproduce%20GPT-2%20124M.pdf) |
+| 05 | [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) | 3 h 31 min | [PDF, 121 pages](05.%20Deep%20Dive%20into%20Frontier%20LLMs.pdf) |
+
 
 What each one is about:
 
