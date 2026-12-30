@@ -4,15 +4,6 @@ Study material made from five of Andrej Karpathy's videos and one of his small p
 
 **New here?** Start with the animation, then read presentation 02, then 05.
 
-| Folder | What is inside |
-|---|---|
-| [`animation/`](animation/) | A 3D film that explains a tiny GPT from start to finish |
-| [`presentation/`](presentation/) | One PDF for each video, with the main ideas and drawings |
-| [`transcript/`](transcript/) | What is said in each video, as plain text |
-| [`video/`](video/) | The subtitle files (`.srt`) for each video |
-
-The numbers 01 to 05 mean the same video in every folder.
-
 ## The five videos
 
 | No. | Video | Length | Presentation | Text |
@@ -57,11 +48,6 @@ The last part is a playground, where you can make names with the real trained mo
 - It needs a browser that can show 3D. If yours can't, the page tells you.
 - On a phone, turn the screen sideways.
 
-## Transcripts and subtitles
-
-- The text files have a time mark about once a minute, such as `[00:12:00]`, so you can find that moment in the video.
-- They were made from the subtitle files. Some words were misheard, such as "Chachi PT" for ChatGPT.
-- The MP4 files are not in `video/` at the moment (about 1.1 GB for all five). Use the links above to watch online. To use the subtitles offline, put each MP4 next to its `.srt` file and give both the same name. Most video players then find the subtitles by themselves.
 
 ## Credits
 
