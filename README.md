@@ -25,7 +25,7 @@ What each one is about:
 
 ## The animation: The Name Factory
 
-Open [`animation/The Name Factory.html`](animation/The%20Name%20Factory.html) with a double click. It opens in your web browser, works without internet, and takes about 13 minutes.
+Open [`The Name Factory.html`](The%20Name%20Factory.html) with a double click. It opens in your web browser, works without internet, and takes about 13 minutes.
 
 It explains [Karpathy's 200-line GPT program](https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95). The program reads about 32,000 real names, practises 1,000 times, then makes up 20 names of its own. The film shows this as a toy factory, with everyday things such as name cards, knobs, water taps, shopping receipts and a prize wheel.
 
